@@ -1,8 +1,8 @@
 [{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.utgconnect.app",
-    "sha256_cert_fingerprints": ["14:C7:05:85:B8:FF:2B:4A:6A:FB:6D:85:83:0D:8F:8F:5B:A4:C7:7F:8C:6A:BE:6A:DB:DD:5A:79:47:6B:5E:EF"]
-  }
-}]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.utgconnect.twa",
+        "sha256_cert_fingerprints": ["23:07:FB:C7:DE:7E:F5:25:64:7F:57:2D:91:37:E0:64:7A:AF:AF:26:A9:4B:B6:7B:37:AF:16:B9:43:2C:FA:3A"]
+      }
+    }]
