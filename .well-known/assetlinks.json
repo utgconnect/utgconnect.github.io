@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.utgconnect.app",
+    "sha256_cert_fingerprints": ["14:C7:05:85:B8:FF:2B:4A:6A:FB:6D:85:83:0D:8F:8F:5B:A4:C7:7F:8C:6A:BE:6A:DB:DD:5A:79:47:6B:5E:EF"]
+  }
+}]
